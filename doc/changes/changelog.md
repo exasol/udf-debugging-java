@@ -1,5 +1,7 @@
+<!-- Generated and maintained by https://github.com/exasol/project-keeper -->
 # Changes
 
+* [1.0.0](changes_1.0.0.md)
 * [0.6.22](changes_0.6.22.md)
 * [0.6.21](changes_0.6.21.md)
 * [0.6.20](changes_0.6.20.md)

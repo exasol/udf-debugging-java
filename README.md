@@ -26,9 +26,9 @@ Install as maven dependency. You can get the dependency declaration by clicking 
 Typically, you use this package together with [test-db-builder-java](https://github.com/exasol/test-db-builder-java) and [exasol-testcontainers](https://github.com/exasol/exasol-testcontainers) as follows:
 
 ```java
-private static final ExasolContainer<?extends ExasolContainer<?>> EXASOL=new ExasolContainer<>();
-final UdfTestSetup udfTestSetup=new UdfTestSetup(getTestHostIp(),EXASOL.getDefaultBucket());
-final ExasolObjectFactory testDbBuilder=new ExasolObjectFactory(EXASOL.createConnection(),
+private static final ExasolContainer EXASOL = new ExasolContainer();
+final UdfTestSetup udfTestSetup = new UdfTestSetup(getTestHostIp(), EXASOL.getDefaultBucket());
+final ExasolObjectFactory testDbBuilder = new ExasolObjectFactory(EXASOL.createConnection(),
         ExasolObjectConfiguration.builder().withJvmOptions(udfTestSetup.getJvmOptions()).build());
 ```
 
@@ -98,7 +98,7 @@ Steps to reproduce
 Known workarounds
 
 * Either run integration tests from the Eclipse IDE
-* or remove `.withJvmOptions(udfTestSetup.getJvmOptions())` from `ExasolObjectConfiguration.builder()` 
+* or remove `.withJvmOptions(udfTestSetup.getJvmOptions())` from `ExasolObjectConfiguration.builder()`
 * or run tests with JVM option `-Dtest.coverage="false"`
 * or run integration tests inside the VM.
 
