@@ -15,6 +15,9 @@ pk_generated_parent.pom                    linguist-generated=true
 .settings/org.eclipse.jdt.core.prefs linguist-generated=true
 .settings/org.eclipse.jdt.ui.prefs   linguist-generated=true
 
+src/test/resources/logging.properties linguist-generated=true
+versionsMavenPluginRules.xml linguist-generated=true
+
 /mvnw linguist-generated=true
 /mvnw.cmd linguist-generated=true
 /.mvn/wrapper/maven-wrapper.properties linguist-generated=true
