@@ -17,7 +17,8 @@ public class TestSetup implements Closeable, AutoCloseable {
     private static final String SCHEMA_NAME = "TEST";
     private static final String UDF_NAME = "HELLO_WORLD";
 
-    private final ExasolContainer<? extends ExasolContainer<?>> exasol = new ExasolContainer<>().withReuse(true);
+    @SuppressWarnings("resource") // Will be closed in method close()
+    private final ExasolContainer exasol = new ExasolContainer().withReuse(true);
     private final Connection connection;
 
     public TestSetup() throws SQLException {
@@ -33,7 +34,7 @@ public class TestSetup implements Closeable, AutoCloseable {
         return this.exasol.getDefaultBucket();
     }
 
-    public ExasolContainer<? extends ExasolContainer<?>> getExasolContainer() {
+    public ExasolContainer getExasolContainer() {
         return this.exasol;
     }
 
