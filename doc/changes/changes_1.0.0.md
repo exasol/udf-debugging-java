@@ -4,7 +4,7 @@ Code name: Dependency security findings
 
 ## Summary
 
-This release records three reported vulnerabilities in transitive dependencies.
+This release fixes three vulnerabilities in transitive dependencies.
 
 ## Breaking Changes
 
