@@ -26,18 +26,16 @@ class PushDownTestingIT {
                 throw new AssertionError("Failed to find adapter script resource on the classpath.");
             }
             return new String(adapterScriptStream.readAllBytes(), StandardCharsets.UTF_8);
-        } catch (IOException exception) {
+        } catch (final IOException exception) {
             throw new AssertionError("Failed to read adapter script resource.", exception);
         }
     }
-
 
     @Test
     void testGetPushDownSqlFromExplainVirtual() throws SQLException {
         try (
                 final TestSetup testSetup = new TestSetup();
-                final Statement statement = testSetup.getConnection().createStatement()
-        ) {
+                final Statement statement = testSetup.getConnection().createStatement()) {
             createVirtualSchema(statement);
             final String pushDownSql = PushDownTesting.getPushDownSql(statement,
                     "SELECT THE_VALUE FROM " + VIRTUAL_SCHEMA_NAME + "." + TABLE_NAME);
@@ -49,13 +47,12 @@ class PushDownTestingIT {
     void testGetSelectionThatIsSentToTheAdapter() throws SQLException {
         try (
                 final TestSetup testSetup = new TestSetup();
-                final Statement statement = testSetup.getConnection().createStatement()
-        ) {
+                final Statement statement = testSetup.getConnection().createStatement()) {
             createVirtualSchema(statement);
             final String pushDownSql = PushDownTesting.getSelectionThatIsSentToTheAdapter(statement,
                     "SELECT THE_VALUE FROM " + VIRTUAL_SCHEMA_NAME + "." + TABLE_NAME
                             + " WHERE THE_VALUE = 'something'");
-            assertThat(pushDownSql, equalTo(TABLE_NAME +".THE_VALUE='something'"));
+            assertThat(pushDownSql, equalTo(TABLE_NAME + ".THE_VALUE='something'"));
         }
     }
 
