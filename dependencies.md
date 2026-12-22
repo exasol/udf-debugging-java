@@ -59,11 +59,11 @@
 | [Build Helper Maven Plugin][51]                         | [The MIT License][52]                          |
 | [Apache Maven GPG Plugin][53]                           | [Apache-2.0][14]                               |
 | [Central Publishing Maven Plugin][54]                   | [The Apache License, Version 2.0][14]          |
-| [Maven Failsafe Plugin][55]                             | [Apache-2.0][14]                               |
-| [JaCoCo :: Maven Plugin][56]                            | [EPL-2.0][6]                                   |
-| [error-code-crawler-maven-plugin][57]                   | [MIT License][58]                              |
-| [Git Commit Id Maven Plugin][59]                        | [GNU Lesser General Public License 3.0][60]    |
-| [Apache Maven Dependency Plugin][61]                    | [Apache-2.0][14]                               |
+| [Apache Maven Dependency Plugin][55]                    | [Apache-2.0][14]                               |
+| [Maven Failsafe Plugin][56]                             | [Apache-2.0][14]                               |
+| [JaCoCo :: Maven Plugin][57]                            | [EPL-2.0][6]                                   |
+| [error-code-crawler-maven-plugin][58]                   | [MIT License][59]                              |
+| [Git Commit Id Maven Plugin][60]                        | [GNU Lesser General Public License 3.0][61]    |
 | [Project Keeper Maven plugin][62]                       | [The MIT License][63]                          |
 | [Apache Maven Clean Plugin][64]                         | [Apache-2.0][14]                               |
 | [Apache Maven Resources Plugin][65]                     | [Apache-2.0][14]                               |
@@ -125,13 +125,13 @@
 [52]: https://spdx.org/licenses/MIT.txt
 [53]: https://maven.apache.org/plugins/maven-gpg-plugin/
 [54]: https://central.sonatype.org
-[55]: https://maven.apache.org/surefire/maven-failsafe-plugin/
-[56]: https://www.jacoco.org/jacoco/trunk/doc/maven.html
-[57]: https://github.com/exasol/error-code-crawler-maven-plugin/
-[58]: https://github.com/exasol/error-code-crawler-maven-plugin/blob/main/LICENSE
-[59]: https://github.com/git-commit-id/git-commit-id-maven-plugin
-[60]: http://www.gnu.org/licenses/lgpl-3.0.txt
-[61]: https://maven.apache.org/plugins/maven-dependency-plugin/
+[55]: https://maven.apache.org/plugins/maven-dependency-plugin/
+[56]: https://maven.apache.org/surefire/maven-failsafe-plugin/
+[57]: https://www.jacoco.org/jacoco/trunk/doc/maven.html
+[58]: https://github.com/exasol/error-code-crawler-maven-plugin/
+[59]: https://github.com/exasol/error-code-crawler-maven-plugin/blob/main/LICENSE
+[60]: https://github.com/git-commit-id/git-commit-id-maven-plugin
+[61]: http://www.gnu.org/licenses/lgpl-3.0.txt
 [62]: https://github.com/exasol/project-keeper/
 [63]: https://github.com/exasol/project-keeper/blob/main/LICENSE
 [64]: https://maven.apache.org/plugins/maven-clean-plugin/

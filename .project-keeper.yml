@@ -4,12 +4,12 @@ sources:
     modules:
       - maven_central
       - integration_tests
+      - mockito_agent
 build:
   runnerOs: ubuntu-24.04
   exasolDbVersions:
-    - "2026.1.1" # Latest version
-    - "2025.1.16" # LTS
-    - "8.29.13" # v8 LTS
+    - "2026.1.2" # Latest version
+    - "2025.1.17" # LTS
   workflows:
     - name: ci-build.yml
       stepCustomizations:
